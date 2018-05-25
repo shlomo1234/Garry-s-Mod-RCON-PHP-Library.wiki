@@ -1,7 +1,7 @@
 Welcome to the Garry-s-Mod-RCON-PHP-Library wiki!
 
 Usage:
- 	`
+`
 $server = "80.149.2.5:27015";
  	
 $rcon = "changeme";
